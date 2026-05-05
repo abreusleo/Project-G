@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/leona/**)",
+      "Read(//c/Users/leona/OneDrive/**)",
+      "Bash(cmd.exe *)",
+      "PowerShell($env:USERPROFILE; $env:OneDrive; [System.Environment]::GetFolderPath\\('Desktop'\\))"
+    ]
+  }
+}
